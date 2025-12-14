@@ -1,0 +1,9 @@
+# --- БЛОКИРОВКА ТЯЖЕЛЫХ ФАЙЛОВ (5GB PROTECT) ---
+mlx-community/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+activations/
+refusal_vector.npy
